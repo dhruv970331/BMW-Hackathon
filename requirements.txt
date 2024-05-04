@@ -3,8 +3,7 @@ azure-search-documents
 azure-identity
 langchain_community
 langchain_openai
-lama_index
 llama-index-vector-stores-azureaisearch
 llama-index-embeddings-azure-openai
 ollama
-azure-cosmo
+azure-cosmos
