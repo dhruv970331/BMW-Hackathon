@@ -1,0 +1,10 @@
+langchain
+azure-search-documents
+azure-identity
+langchain_community
+angchain_openai
+lama_index
+llama-index-vector-stores-azureaisearch
+llama-index-embeddings-azure-openai
+ollama
+azure-cosmo
