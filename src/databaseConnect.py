@@ -1,6 +1,6 @@
 # cosmos_connection.py
 
-from azure.cosmos import CosmosClient, exceptions, PartitionKey
+from azure.cosmos import CosmosClient, PartitionKey
 
 def query_cosmos_db(database_name, container_name,query_text):
     # Azure Cosmos DB credentials
